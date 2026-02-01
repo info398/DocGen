@@ -12,3 +12,4 @@ _tmp_*
 .env.*
 Thumbs.db
 .DS_Store
+dokumente_output/
