@@ -1,0 +1,5 @@
+Alte Bezeichnung        Neue Bezeichnung
+
+Vertragsstatus		Vertragsdatum
+SLA			Vergütung
+Pipeline_Status		Unterschriftsdatum			

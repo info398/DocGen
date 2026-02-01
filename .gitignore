@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+debug_output/
+_tmp_*
+.mypy_cache/
+.ruff_cache/
+.streamlit/
+.env
+.env.*
+Thumbs.db
+.DS_Store
